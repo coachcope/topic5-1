@@ -1,0 +1,15 @@
+<form th:action="@{/loginForm}" th:object="${loginModel}" method="post">
+
+    Username:
+    <input type="text" th:field="*{username}" />
+    <span th:if="${#fields.hasErrors('username')}" th:errors="*{username}"></span>
+    <br><br>
+
+    Password:
+    <input type="password" th:field="*{password}" />
+    <span th:if="${#fields.hasErrors('password')}" th:errors="*{password}"></span>
+    <br><br>
+
+    <input type="submit" value="Login">
+
+</form>>

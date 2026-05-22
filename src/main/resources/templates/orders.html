@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Orders Page</title>
+</head>
+<body>
+
+<h2>Orders List</h2>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Order No</th>
+        <th>Product</th>
+        <th>Price</th>
+        <th>Quantity</th>
+    </tr>
+
+    <tr th:each="order : ${orders}">
+        <td th:text="${order.id}"></td>
+        <td th:text="${order.orderNo}"></td>
+        <td th:text="${order.productName}"></td>
+        <td th:text="${order.price}"></td>
+        <td th:text="${order.quantity}"></td>
+    </tr>
+
+</table>
+
+</body>
+</html>
