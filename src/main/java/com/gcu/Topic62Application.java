@@ -7,12 +7,12 @@ import org.springframework.context.ConfigurableApplicationContext;
 import com.gcu.business.OrdersBusinessInterface;
 
 @SpringBootApplication
-public class Topic42Application {
+public class Topic62Application {
 
     public static void main(String[] args) {
 
         ConfigurableApplicationContext context =
-                SpringApplication.run(Topic42Application.class, args);
+                SpringApplication.run(Topic62Application.class, args);
 
         // 🔥 FORCE MULTIPLE CREATIONS
         OrdersBusinessInterface service1 = context.getBean(OrdersBusinessInterface.class);
